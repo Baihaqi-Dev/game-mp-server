@@ -1,0 +1,15 @@
+{
+  "name": "game-mp-server",
+  "version": "1.0.0",
+  "description": "Multiplayer WebSocket server untuk game simulasi 3D",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
